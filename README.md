@@ -15,7 +15,7 @@ no GitHub Pages.
 index.html                          # página inicial com os botões das atividades
 styles.css                          # estilos mobile first / visual infantil
 script.js                           # saudação, revelações e melhorias progressivas
-assets/og-image.png                 # miniatura de compartilhamento (1200×630)
+assets/og-image.jpg                 # miniatura de compartilhamento (1200×630)
 ADE_em_Acao_Pratica_Educativa.html  # atividade 1 (conteúdo original)
 Jogo_Trilha_do_Cuidar_vf.html       # atividade 2 (conteúdo original)
 skills/mobile-first-infantil/SKILL.md
@@ -30,7 +30,7 @@ As metatags Open Graph em `index.html` apontam para:
 
 Se o site for publicado em outro endereço, atualize as tags `og:url`, `og:image`
 e `twitter:image`. O WhatsApp guarda a prévia em cache; ao trocar a imagem,
-altere o nome do arquivo (por exemplo, `og-image-v2.png`) para forçar a atualização.
+altere o nome do arquivo (por exemplo, `og-image-v2.jpg`) para forçar a atualização.
 
 ## Atividades
 
