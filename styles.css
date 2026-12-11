@@ -699,6 +699,19 @@ a {
   color: var(--coral-deep);
 }
 
+.card--reading .card-art {
+  background: linear-gradient(150deg, #dff3e3 0%, #bfe9ef 100%);
+}
+
+.card--reading .card-kicker {
+  background: #eee9fb;
+  color: #5b4b9d;
+}
+
+.card--reading .card-cta {
+  color: #5b4b9d;
+}
+
 /* ---------- Rodapé ---------- */
 
 .site-footer {
@@ -821,12 +834,40 @@ a {
   .card-art {
     height: 196px;
   }
+
+  .card--reading .card-art {
+    min-height: 240px;
+  }
 }
 
 @media (min-width: 760px) {
   .cards {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 22px;
+  }
+
+  .card--reading {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    align-items: stretch;
+  }
+
+  .card--reading .card-art {
+    width: 50%;
+    height: auto;
+  }
+
+  .card--reading .card-body {
+    justify-content: center;
+    padding: 26px 30px;
+  }
+
+  .card--reading .card-title {
+    font-size: 2rem;
+  }
+
+  .card--reading .card-desc {
+    flex: 0 0 auto;
   }
 
   .footer-love {

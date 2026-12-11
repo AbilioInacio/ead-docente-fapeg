@@ -70,7 +70,7 @@ quieto e disciplinado.
 index.html          # entrada do curso
 styles.css          # estilos (mobile first)
 script.js           # melhorias progressivas
-.opencode/skills/   # diretrizes do projeto
+skills/             # diretrizes do projeto
 *.html              # atividades (não alterar o conteúdo)
 ```
 

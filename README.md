@@ -6,8 +6,8 @@ com foco na Educação Infantil.
 ## Como usar
 
 Abra o arquivo `index.html` no navegador. A página inicial apresenta as atividades
-e leva para cada material. Tudo funciona sem instalação e também pode ser publicado
-no GitHub Pages.
+e leva para cada material. Tudo funciona sem instalação e pode ser publicado em
+qualquer hospedagem estática, como o Netlify.
 
 ## Estrutura
 
@@ -15,9 +15,11 @@ no GitHub Pages.
 index.html                          # página inicial com os botões das atividades
 styles.css                          # estilos mobile first / visual infantil
 script.js                           # saudação, revelações e melhorias progressivas
-assets/og-image.jpg                 # miniatura de compartilhamento (1200×630)
 ADE_em_Acao_Pratica_Educativa.html  # atividade 1 (conteúdo original)
 Jogo_Trilha_do_Cuidar_vf.html       # atividade 2 (conteúdo original)
+Parecer_Medicamentos_Escola.html    # parecer sobre medicamentos na escola
+assets/og-image.jpg                 # miniatura de compartilhamento da home
+assets/og-parecer-medicamentos.jpg  # miniatura do parecer (1200×630)
 skills/mobile-first-infantil/SKILL.md
                                     # diretrizes de design do projeto
 opencode.json                       # registra a pasta skills no OpenCode
@@ -37,9 +39,11 @@ altere o nome do arquivo (por exemplo, `og-image-v2.jpg`) para forçar a atualiz
 - **ADE em Ação — Desafios da Prática Educativa**: 10 desafios e 2 brindes sobre
   observação, inclusão, cuidado e planejamento.
 - **Trilha do Cuidar**: 10 missões e 30 estrelas sobre escuta, cuidado e autonomia.
+- **Medicamentos na escola**: parecer técnico da Profa. Damares sobre legislação,
+  orientações da Sociedade Brasileira de Pediatria e procedimentos de cuidado.
 
 Os arquivos das atividades são mantidos exatamente como foram entregues.
 
 ## Créditos
 
-Materiais do Prof. Greiton Toledo de Azevedo · EAD Docente · IF Goiano.
+Materiais do Prof. Greiton Toledo de Azevedo · Parecer da Profa. Damares · EAD Docente · IF Goiano.
