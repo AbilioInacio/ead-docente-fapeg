@@ -1218,13 +1218,15 @@
     /* Impressão: apenas a ficha */
     @media print {
       @page {
+        size: A4 portrait;
         margin: 12mm;
       }
 
+      html,
       body {
         background: #fff !important;
         color: #000;
-        font-size: 11pt;
+        font-size: 10.5pt;
       }
 
       .reading-progress,
@@ -1233,7 +1235,10 @@
       .toc,
       .site-footer,
       .print-button,
-      .no-print {
+      .no-print,
+      .skip-link,
+      #nl-badge-frame,
+      iframe[title="Powered by Netlify"] {
         display: none !important;
       }
 
@@ -1275,11 +1280,27 @@
         background: #fff;
       }
 
+      #ficha .form-fields {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 10px 14px;
+        margin-bottom: 16px;
+      }
+
+      #ficha .field--wide,
+      #ficha .field--full {
+        grid-column: 1 / -1;
+      }
+
       .form-sheet h3 {
+        margin: 0 0 2px;
         font-size: 15pt;
+        line-height: 1.15;
       }
 
       .form-sheet .form-subtitle {
+        margin: 0 0 12px;
+        font-size: 8.5pt;
+        line-height: 1.35;
         color: #333;
       }
 
@@ -1288,26 +1309,58 @@
         color: #000;
       }
 
-      .field input,
-      .form-sheet td input {
+      .field span {
+        font-size: 0.66rem;
+      }
+
+      .field input {
+        min-height: 34px;
         border-color: #000;
         color: #000;
       }
 
+      .form-sheet table {
+        margin-bottom: 14px;
+      }
+
       .form-sheet th,
       .form-sheet td {
+        padding: 3px 5px;
         border-color: #000;
       }
 
       .form-sheet th {
         background: #f1f1f1;
+        font-size: 0.7rem;
+      }
+
+      .form-sheet td {
+        height: 36px;
+      }
+
+      .form-sheet td input {
+        min-height: 30px;
+        border-color: #000;
+        color: #000;
+      }
+
+      .signature {
+        margin-top: 14px;
+      }
+
+      .signature p {
+        margin-bottom: 22px;
+        line-height: 1.4;
       }
 
       .signature-line {
         border-color: #000;
+        margin-bottom: 16px;
       }
 
       .form-note {
+        margin-top: 12px;
+        padding-top: 8px;
         color: #333 !important;
         border-color: #999;
       }
