@@ -1017,6 +1017,149 @@
       text-underline-offset: 2px;
     }
 
+    /* Card da aula em vídeo */
+    .lesson-card {
+      display: grid;
+      margin: 0 0 20px;
+      overflow: hidden;
+      border: 1px solid #d5e7da;
+      border-radius: 24px;
+      background: #fffdf7;
+      box-shadow: 0 10px 24px rgba(23, 78, 66, 0.08);
+      color: inherit;
+      text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .lesson-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--green-3);
+      box-shadow: 0 16px 32px rgba(23, 78, 66, 0.14);
+    }
+
+    .lesson-card-media {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #f3e6c9;
+    }
+
+    .lesson-card-media img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .lesson-card-play {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      display: grid;
+      place-items: center;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: rgba(255, 253, 247, 0.95);
+      box-shadow: 0 10px 24px rgba(27, 59, 52, 0.3);
+      color: var(--coral-deep);
+      transform: translate(-50%, -50%);
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .lesson-card-play svg {
+      width: 24px;
+      height: 24px;
+      margin-left: 3px;
+    }
+
+    .lesson-card:hover .lesson-card-play {
+      background: #fff;
+      transform: translate(-50%, -50%) scale(1.08);
+    }
+
+    .lesson-card-body {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 18px;
+    }
+
+    .lesson-card-kicker {
+      margin: 0;
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--coral-deep);
+    }
+
+    .lesson-card-title {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.01em;
+      color: var(--green);
+    }
+
+    .lesson-card-desc {
+      margin: 0;
+      font-size: 0.9rem;
+      line-height: 1.55;
+      color: var(--ink-soft);
+    }
+
+    .lesson-card-meta {
+      margin: 2px 0 0;
+      font-size: 0.74rem;
+      font-weight: 700;
+      line-height: 1.4;
+      color: #5f756b;
+    }
+
+    .lesson-card-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 8px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--green-2);
+    }
+
+    .lesson-card-cta svg {
+      width: 15px;
+      height: 15px;
+      transition: transform 0.2s ease;
+    }
+
+    .lesson-card:hover .lesson-card-cta svg,
+    .lesson-card:focus-visible .lesson-card-cta svg {
+      transform: translateX(3px);
+    }
+
+    @media (min-width: 720px) {
+      .lesson-card {
+        grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+      }
+
+      .lesson-card-media {
+        aspect-ratio: auto;
+        height: 100%;
+        min-height: 210px;
+      }
+
+      .lesson-card-body {
+        justify-content: center;
+        padding: 20px 22px;
+      }
+
+      .lesson-card-title {
+        font-size: 1.5rem;
+      }
+    }
+
     .editorial-note {
       margin-top: 26px;
       padding: 16px 18px;
@@ -1783,7 +1926,26 @@
             </ol>
           </div>
 
-          <p class="editorial-note"><strong>Nota da edição:</strong> o texto foi transcrito do documento compartilhado pela Profa. Damares. Foram feitas correções de ortografia, pontuação e padronização de nomes, sem alteração do sentido. A ficha, que aparecia repetida três vezes no original, foi consolidada em uma versão única e imprimível.</p>
+          <a class="lesson-card" href="https://www.youtube.com/watch?v=2G8qnGOLcEE" target="_blank" rel="noopener noreferrer" aria-label="Assistir à aula Intervenções Práticas na Escola no YouTube (abre em nova aba)">
+            <span class="lesson-card-media">
+              <img src="assets/aula-intervencoes-praticas-escola.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="Cartaz do encontro online Intervenções Práticas na Escola, com a professora Damaris Gomes, do IF Goiano.">
+              <span class="lesson-card-play" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+              </span>
+            </span>
+            <span class="lesson-card-body">
+              <span class="lesson-card-kicker">Aula no YouTube</span>
+              <span class="lesson-card-title">Intervenções Práticas na Escola</span>
+              <span class="lesson-card-desc">Encontro online do IF Goiano para o curso Técnico em Auxiliar de Docência de Educação Infantil, com a professora Damaris Gomes.</span>
+              <span class="lesson-card-meta">IF Goiano · 10 dez 2026 · 1h07</span>
+              <span class="lesson-card-cta">
+                Assistir à aula
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </span>
+          </a>
+
+          <p class="editorial-note"><strong>Nota da edição:</strong> o texto foi transcrito do documento compartilhado pela Profa. Damares.</p>
         </section>
       </article>
     </div>
