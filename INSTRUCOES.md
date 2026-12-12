@@ -49,7 +49,26 @@ O botão deve:
 
 Não há regra específica de hospedagem: o projeto é um site estático.
 
-## 6. Compartilhamento
+## 6. Cards da página inicial
+
+Todo novo card criado em `index.html` deve seguir estas regras:
+
+- **Data de publicação obrigatória:** inclua a data no card com
+  `<span class="card-date">` e o ícone de calendário, no formato
+  “Publicado em DD/MM/AAAA”. A data fica logo abaixo da descrição, antes do
+  rodapé do card.
+- **Inserção no topo:** o novo card entra como primeiro item dentro de
+  `.cards`, acima dos cards já existentes.
+- **Ordem do mais novo para o mais antigo:** os cards ficam empilhados por data
+  de publicação, do mais recente para o mais antigo. Em caso de empate,
+  mantenha a ordem de publicação.
+- **Ordem no HTML:** use a ordem do próprio HTML, não `order` ou `row-reverse`
+  no CSS, para que leitores de tela e navegação por teclado sigam a mesma
+  sequência visual.
+- **Sem data desconhecida:** todo card novo precisa de uma data real de
+  publicação; não use datas provisórias.
+
+## 7. Compartilhamento
 
 - Imagens de prévia em 1200×630, em JPEG e com tamanho reduzido.
 - Inclua `og:title`, `og:description`, `og:url`, `og:image` e Twitter Card.
@@ -57,7 +76,7 @@ Não há regra específica de hospedagem: o projeto é um site estático.
 - Para atualizar uma prévia em cache, troque o nome do arquivo ou use uma versão
   nova.
 
-## 7. Qualidade
+## 8. Qualidade
 
 Antes de concluir uma alteração:
 
@@ -67,7 +86,7 @@ Antes de concluir uma alteração:
 - confira navegação por teclado e foco visível;
 - rode uma auditoria de acessibilidade quando a mudança for visual.
 
-## 8. Git
+## 9. Git
 
 - Peça autorização individual antes do **commit**.
 - Peça autorização individual antes do **push**.
@@ -80,5 +99,6 @@ Antes de concluir uma alteração:
 - [ ] A página funciona no celular?
 - [ ] O botão de compartilhar está presente em páginas novas?
 - [ ] Os links e metadados estão corretos?
+- [ ] O card novo tem data de publicação e está no topo da lista?
 - [ ] A alteração foi testada?
 - [ ] A autorização para commit e push foi solicitada?
