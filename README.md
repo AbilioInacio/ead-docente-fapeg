@@ -7,11 +7,28 @@ com foco na Educação Infantil.
 
 Abra o arquivo `index.html` no navegador. A página inicial apresenta as atividades
 e leva para cada material. Tudo funciona sem instalação e pode ser publicado em
-qualquer hospedagem estática, como o Netlify.
+qualquer hospedagem estática.
+
+## Prévia
+
+[![Página inicial no desktop](assets/screenshots/home-desktop.jpg)](https://ead-docente-ifgoiano.netlify.app/)
+
+[![Página inicial no celular](assets/screenshots/home-mobile.jpg)](https://ead-docente-ifgoiano.netlify.app/)
+
+[![Página do parecer](assets/screenshots/parecer-desktop.jpg)](https://ead-docente-ifgoiano.netlify.app/Parecer_Medicamentos_Escola.html)
+
+## Documentação
+
+- [Contexto do projeto](CONTEXTO.md)
+- [Instruções do projeto](INSTRUCOES.md)
+- [Skill Mobile First Infantil](skills/mobile-first-infantil/SKILL.md)
 
 ## Estrutura
 
 ```text
+README.md                           # visão geral e prévia do site
+CONTEXTO.md                         # contexto do projeto
+INSTRUCOES.md                       # regras para alterações futuras
 index.html                          # página inicial com os botões das atividades
 styles.css                          # estilos mobile first / visual infantil
 script.js                           # saudação, revelações e melhorias progressivas
@@ -20,6 +37,7 @@ Jogo_Trilha_do_Cuidar_vf.html       # atividade 2 (conteúdo original)
 Parecer_Medicamentos_Escola.html    # parecer sobre medicamentos na escola
 assets/og-image.jpg                 # miniatura de compartilhamento da home
 assets/og-parecer-medicamentos.jpg  # miniatura do parecer (1200×630)
+assets/screenshots/                 # prints usados na prévia do README
 skills/mobile-first-infantil/SKILL.md
                                     # diretrizes de design do projeto
 opencode.json                       # registra a pasta skills no OpenCode
