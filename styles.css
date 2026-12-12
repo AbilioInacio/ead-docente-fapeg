@@ -680,6 +680,22 @@ a {
   color: #5f756b;
 }
 
+.card-date {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-start;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #5f756b;
+}
+
+.card-date svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+
 .card-cta {
   display: inline-flex;
   align-items: center;
